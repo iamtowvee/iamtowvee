@@ -15,7 +15,8 @@ I'm 15 y.o. I don't say my name (use iamtowvee, or simply `iat`, `tow`, etc). I 
 
 ## Projects
 
-[**Skorpion Programming Language**](https://github.com/iamtowvee/skorpion)
+[**Skorpion Programming Language**](https://github.com/skorpion-language/skorpion)
+[**BloomClipWindow**](https://github.com/iamtowvee/bcw)
 
 ## Contacts & Links
 Email: <iamtowvee@gmail.com>
